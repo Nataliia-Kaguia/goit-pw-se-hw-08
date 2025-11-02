@@ -1,0 +1,5 @@
+dnspython==2.8.0
+mongoengine==0.29.1
+pymongo==4.15.3
+python-dotenv==1.2.1
+redis==7.0.1
